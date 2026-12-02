@@ -1,0 +1,39 @@
+{
+  "1": {
+    "0xd90e2f925da726b50c4ed8d0fb90ad053324f31b": {"protocol": "Tornado Cash Router", "asset": "MULTI"},
+    "0x722122df12d4e14e13ac3b6895a86e84145b6967": {"protocol": "Tornado Cash Proxy", "asset": "MULTI"},
+    "0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc": {"protocol": "Tornado Cash", "asset": "0.1 ETH"},
+    "0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936": {"protocol": "Tornado Cash", "asset": "1 ETH"},
+    "0x910cbd523d972eb0a6f4cae4618ad62622b39dbf": {"protocol": "Tornado Cash", "asset": "10 ETH"},
+    "0xa160cdab225685da1d56aa342ad8841c3b53f291": {"protocol": "Tornado Cash", "asset": "100 ETH"},
+    "0xfa7093cdd9ee6932b4eb2c9e1cde7ce00b1fa4b9": {"protocol": "Railgun Smart Wallet", "asset": "MULTI"}
+  },
+  "42161": {
+    "0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc": {"protocol": "Tornado Cash", "asset": "0.1 ETH"},
+    "0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936": {"protocol": "Tornado Cash", "asset": "1 ETH"},
+    "0x910cbd523d972eb0a6f4cae4618ad62622b39dbf": {"protocol": "Tornado Cash", "asset": "10 ETH"},
+    "0xa160cdab225685da1d56aa342ad8841c3b53f291": {"protocol": "Tornado Cash", "asset": "100 ETH"},
+    "0xfa7093cdd9ee6932b4eb2c9e1cde7ce00b1fa4b9": {"protocol": "Railgun Smart Wallet", "asset": "MULTI"}
+  },
+  "10": {
+    "0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc": {"protocol": "Tornado Cash", "asset": "0.1 ETH"},
+    "0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936": {"protocol": "Tornado Cash", "asset": "1 ETH"},
+    "0x910cbd523d972eb0a6f4cae4618ad62622b39dbf": {"protocol": "Tornado Cash", "asset": "10 ETH"},
+    "0xa160cdab225685da1d56aa342ad8841c3b53f291": {"protocol": "Tornado Cash", "asset": "100 ETH"}
+  },
+  "56": {
+    "0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc": {"protocol": "Tornado Cash", "asset": "0.1 BNB"},
+    "0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936": {"protocol": "Tornado Cash", "asset": "1 BNB"},
+    "0x910cbd523d972eb0a6f4cae4618ad62622b39dbf": {"protocol": "Tornado Cash", "asset": "10 BNB"},
+    "0xa160cdab225685da1d56aa342ad8841c3b53f291": {"protocol": "Tornado Cash", "asset": "100 BNB"}
+  },
+  "8453": {
+    "0xfa7093cdd9ee6932b4eb2c9e1cde7ce00b1fa4b9": {"protocol": "Railgun Smart Wallet", "asset": "MULTI"}
+  },
+  "137": {
+    "0x1e34a77868e19a6647b1f2f47b51ed72dede95dd": {"protocol": "Tornado Cash", "asset": "100 MATIC"},
+    "0xdf231d99ff825b3aef429f207870279d901645eb": {"protocol": "Tornado Cash", "asset": "1000 MATIC"},
+    "0xaf4c0b70b2ea9fb7487cfe7abb62cf40415e2861": {"protocol": "Tornado Cash", "asset": "10000 MATIC"},
+    "0x723b78e67497e85279cb204544566f1dc5d28219": {"protocol": "Tornado Cash", "asset": "100000 MATIC"}
+  }
+}
